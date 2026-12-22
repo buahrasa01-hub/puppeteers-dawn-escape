@@ -1,5 +1,9 @@
 # The Puppeteer's Dawn
 
+[![make.fun competition](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![The Puppeteer's Dawn rank](https://make.fun/badge/best-escape-room-game-20261221-1600/buahrasa01-hub/puppeteers-dawn-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![The Puppeteer's Dawn reward](https://make.fun/badge/best-escape-room-game-20261221-1600/buahrasa01-hub/puppeteers-dawn-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+
 An escape room built for **make.fun**.
 
 ## Story
